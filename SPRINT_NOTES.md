@@ -11,3 +11,5 @@ Un employé connecté peut demander un congé et suivre la réponse, et son mana
 Le Sprint 1 contient les 5 stories Must (13 SP) : SCRUM-11, 14, 16, 18 et 20.
 Durée : 2 semaines. Chaque membre porte une story, Kevin vérifie les critères d'acceptation.
 Aucune application n'est développée dans ce TD, ce fichier sert à la traçabilité.
+
+Lien Jira : SCRUM-14
